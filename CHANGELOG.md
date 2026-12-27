@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.3.0](https://github.com/mertkayacs/xdfdet/compare/v1.2.0...v1.3.0) (2026-12-27)
+
+
+### Features
+
+* **cli:** add --frame-scores to predict ([#95](https://github.com/mertkayacs/xdfdet/issues/95)) ([bcdc78b](https://github.com/mertkayacs/xdfdet/commit/bcdc78b54247a83c369787385144e76123ba048d))
+
+
+### Bug Fixes
+
+* **cli:** deduplicate batch video inputs ([#92](https://github.com/mertkayacs/xdfdet/issues/92)) ([12ca799](https://github.com/mertkayacs/xdfdet/commit/12ca799cae48caca8668291a76dfe02023d719c1))
+
+
+### Documentation
+
+* **quickstart:** say what the two models are ([#94](https://github.com/mertkayacs/xdfdet/issues/94)) ([dded129](https://github.com/mertkayacs/xdfdet/commit/dded1295aa3d1b4dd670f67647e5425ccfa4a146))
+* **readme:** add a complete Python video-scoring example ([#96](https://github.com/mertkayacs/xdfdet/issues/96)) ([853dca5](https://github.com/mertkayacs/xdfdet/commit/853dca53dd3f614c259eca2e3e149541143c0515))
+
 ## [1.2.0](https://github.com/mertkayacs/xdfdet/compare/v1.1.2...v1.2.0) (2026-12-26)
 
 
